@@ -1,0 +1,52 @@
+{
+    "users": [
+        {
+            "username": "nitesh",
+            "password": "nitesh"
+        }
+    ],
+    "trains": [
+        {
+            "train_id": "101",
+            "name": "Mumbai Express",
+            "source": "Mumbai",
+            "destination": "Delhi",
+            "available_seats": 51
+        },
+        {
+            "train_id": "102",
+            "name": "Delhi Superfast",
+            "source": "Delhi",
+            "destination": "Mumbai",
+            "available_seats": 40
+        },
+        {
+            "train_id": "103",
+            "name": "Pune Intercity",
+            "source": "Pune",
+            "destination": "Mumbai",
+            "available_seats": 30
+        },
+        {
+            "train_id": "104",
+            "name": "Chennai Mail",
+            "source": "Mumbai",
+            "destination": "Chennai",
+            "available_seats": 25
+        }
+    ],
+    "bookings": [
+        {
+            "user": "nitesh",
+            "train_id": "101",
+            "pnr": "3QD3TE",
+            "status": "cancelled"
+        },
+        {
+            "user": "nitesh",
+            "train_id": "101",
+            "pnr": "0PV3NT",
+            "status": "confirmed"
+        }
+    ]
+}
